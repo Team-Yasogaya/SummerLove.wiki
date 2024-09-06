@@ -23,7 +23,7 @@
 
 * Summerlove (Now Or Never) Disc 3 - The Moon Represents My Heart 
 
-* Disc 3, Track 1 - Semi-Charmed Life
+* Disc 3, Track 1 - Osozaki Girl
 
 * Disc 3, Track 2 - Far From The Fishes (MK Ultra)
 
