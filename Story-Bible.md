@@ -1,6 +1,6 @@
 # Episode Listing
 
-•	Summerlove (Now Or Never) Disc 1 - Friday Chinatown
+•	Summerlove (Now Or Never) Disc 1 - Flyday Chinatown
 
 •	Disc 1, Track 1 - Crystal Japan
 
@@ -10,8 +10,28 @@
 
 •	Disc 1, Track 4 - You Can Call Me Al
 
-[Disc 2 and others a headache for a later time]
 
+* Summerlove (Now Or Never) Disc 2 - Labyrinth
+
+* Disc 2, Track 1 -  My Iron Lung 
+
+* Disc 2, Track 2 - Floatin' Like The Moon 
+
+* Disc 2, Track 3 - T'en Va Pas
+
+* Disc 2, Track 4 - Prisencolinensinainciusol
+
+* Summerlove (Now Or Never) Disc 3 - The Moon Represents My Heart 
+
+* Disc 3, Track 1 - Semi-Charmed Life
+
+* Disc 3, Track 2 - Far From The Fishes (MK Ultra)
+
+* Disc 3, Track 3 - Thank You My Twilight
+
+* Disc 3, Track 4 - Sayonara Elegy  
+
+* Summerlove (Now Or Never) Final Disc - Stay With Me (Mayonaka No Doa O Tataki)
 
 # Player Characters
 
