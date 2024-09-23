@@ -29,7 +29,7 @@
 
 * Disc 3, Track 3 - Thank You My Twilight
 
-* Disc 3, Track 4 - Sayonara Elegy  
+* Disc 3, Track 4 - Jeena Yahan, Marna Yahan  
 
 * Summerlove (Now Or Never) Final Disc - Stay With Me (Mayonaka No Doa O Tataki)
 
