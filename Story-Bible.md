@@ -27,9 +27,9 @@
 
 * Disc 3, Track 2 - Far From The Fishes (MK Ultra)
 
-* Disc 3, Track 3 - Thank You My Twilight
+* Disc 3, Track 3 - Jeena Yahan, Marna Yahan
 
-* Disc 3, Track 4 - Jeena Yahan, Marna Yahan  
+* Disc 3, Track 4 -   Thank You MY Twilight
 
 * Summerlove (Now Or Never) Final Disc - Stay With Me (Mayonaka No Doa O Tataki)
 
